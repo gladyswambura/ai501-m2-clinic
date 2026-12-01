@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+*.db
+*.db-wal
+*.db-shm
+.coverage
+.pytest_cache/
+model.json
